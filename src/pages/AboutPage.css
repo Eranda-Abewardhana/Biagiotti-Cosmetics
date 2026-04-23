@@ -1,0 +1,223 @@
+/* ===== ABOUT PAGE ===== */
+.about-container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.about-story {
+  padding: 90px 0 80px;
+  background: white;
+}
+
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-story-img {
+  position: relative;
+}
+
+.about-story-img img {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  display: block;
+}
+
+.about-story-accent {
+  position: absolute;
+  bottom: -24px;
+  right: -24px;
+  width: 60%;
+  height: 60%;
+  border: 2px solid #e8d5c4;
+  z-index: -1;
+}
+
+.about-eyebrow {
+  font-family: 'Cormorant', Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
+  color: #b68a6a;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.about-heading {
+  font-family: 'Cormorant', Georgia, serif;
+  font-size: 40px;
+  font-weight: 400;
+  color: #1a1a1a;
+  line-height: 1.25;
+  margin: 0 0 28px;
+}
+
+.about-story-text p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  line-height: 1.85;
+  color: #666;
+  margin: 0 0 18px;
+}
+
+.about-cta-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 13px 36px;
+  background: #1a1a1a;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.about-cta-btn:hover { background: #333; }
+
+/* Stats */
+.about-stats {
+  background: #1a1a1a;
+  padding: 60px 0;
+}
+
+.about-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.about-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  border-right: 1px solid rgba(255,255,255,0.1);
+}
+
+.about-stat:last-child { border-right: none; }
+
+.about-stat-num {
+  font-family: 'Cormorant', Georgia, serif;
+  font-size: 52px;
+  font-weight: 300;
+  color: white;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.about-stat-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #888;
+}
+
+/* Values */
+.about-values {
+  padding: 90px 0;
+  background: #faf8f6;
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  margin-top: 50px;
+}
+
+.about-value-card {
+  background: white;
+  padding: 40px 28px;
+  text-align: center;
+  border: 1px solid #f0eeeb;
+  transition: box-shadow 0.3s;
+}
+
+.about-value-card:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+}
+
+.about-value-icon {
+  font-size: 28px;
+  color: #b68a6a;
+  margin-bottom: 18px;
+}
+
+.about-value-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  margin: 0 0 14px;
+}
+
+.about-value-desc {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  line-height: 1.75;
+  color: #888;
+  margin: 0;
+}
+
+/* Mission banner */
+.about-mission {
+  padding: 100px 40px;
+  background: #1a1a1a;
+  text-align: center;
+}
+
+.about-mission-inner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.about-mission-heading {
+  font-family: 'Cormorant', Georgia, serif;
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+  color: white;
+  line-height: 1.5;
+  margin: 12px 0 36px;
+}
+
+.about-mission-btn {
+  display: inline-block;
+  padding: 14px 44px;
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.about-mission-btn:hover {
+  background: white;
+  color: #1a1a1a;
+}
+
+@media (max-width: 1100px) {
+  .about-values-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .about-stat { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
+}
+
+@media (max-width: 768px) {
+  .about-story-grid { grid-template-columns: 1fr; gap: 40px; }
+  .about-values-grid { grid-template-columns: 1fr; }
+  .about-container { padding: 0 20px; }
+  .about-heading { font-size: 30px; }
+}

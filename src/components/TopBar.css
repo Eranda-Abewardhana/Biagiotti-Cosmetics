@@ -1,0 +1,79 @@
+.top-bar {
+  background: #111;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #222;
+}
+
+.top-bar-inner {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  gap: 12px;
+}
+
+.top-bar-left,
+.top-bar-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.top-bar-right {
+  justify-content: flex-end;
+}
+
+.top-bar-center {
+  flex: 1;
+  text-align: center;
+}
+
+.top-bar-promo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  font-style: italic;
+  color: #888;
+  letter-spacing: 0.5px;
+}
+
+.top-bar-link {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  font-style: italic;
+  color: #888;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+
+.top-bar-link:hover { color: #ddd; }
+
+.top-bar-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.top-bar-sep {
+  color: #444;
+  font-size: 10px;
+}
+
+@media (max-width: 768px) {
+  .top-bar-left { display: none; }
+  .top-bar-center { text-align: left; }
+}
+
+@media (max-width: 480px) {
+  .top-bar-promo { font-size: 10px; }
+}

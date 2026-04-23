@@ -1,0 +1,285 @@
+.product-page {}
+
+.pdp-container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 64px 24px 100px;
+}
+
+/* Layout */
+.pdp-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  margin-bottom: 80px;
+}
+
+/* Images */
+.pdp-images {
+  display: flex;
+  gap: 16px;
+}
+
+.pdp-thumbs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.pdp-thumb {
+  width: 76px;
+  background: none;
+  border: 2px solid transparent;
+  padding: 0;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.pdp-thumb--active {
+  border-color: #1a1a1a;
+}
+
+.pdp-thumb img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 3/4;
+}
+
+.pdp-main-image {
+  flex: 1;
+  overflow: hidden;
+  background: #f9f7f7;
+}
+
+.pdp-main-image img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Details */
+.pdp-name {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  color: #1a1a1a;
+  margin: 0 0 14px;
+}
+
+.pdp-price {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  color: #1a1a1a;
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.pdp-stars {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-bottom: 4px;
+}
+
+.star { color: #ddd; font-size: 14px; }
+.star--filled { color: #c9a96e; }
+
+.pdp-review-count {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color: #aaa;
+  margin-left: 8px;
+  font-style: italic;
+}
+
+.pdp-divider {
+  border: none;
+  border-top: 1px solid #f0f0f0;
+  margin: 24px 0;
+}
+
+.pdp-description {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  line-height: 1.85;
+  color: #777;
+  font-style: italic;
+}
+
+/* Actions */
+.pdp-actions {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.pdp-qty {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+}
+
+.qty-btn {
+  background: none;
+  border: none;
+  width: 36px;
+  height: 46px;
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.qty-btn:hover { color: #1a1a1a; }
+
+.qty-value {
+  width: 40px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  border-left: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pdp-buy-btn {
+  flex: 1;
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 0 28px;
+  height: 46px;
+  transition: background 0.2s;
+}
+
+.pdp-buy-btn:hover { background: #333; }
+
+.pdp-wish-btn {
+  width: 46px;
+  height: 46px;
+  border: 1px solid #ddd;
+  background: white;
+  font-size: 20px;
+  cursor: pointer;
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.pdp-wish-btn:hover,
+.pdp-wish-btn--active {
+  background: #1a1a1a;
+  color: white;
+  border-color: #1a1a1a;
+}
+
+/* Meta */
+.pdp-meta {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #888;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pdp-meta strong {
+  color: #1a1a1a;
+  font-weight: 500;
+  margin-right: 8px;
+}
+
+/* Related */
+.pdp-related {}
+
+.pdp-related-title {
+  font-family: 'Cormorant', 'Georgia', serif;
+  font-size: 30px;
+  font-weight: 300;
+  color: #1a1a1a;
+  margin: 0 0 40px;
+  letter-spacing: 1px;
+}
+
+.pdp-related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+.pdp-related-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.pdp-related-img {
+  overflow: hidden;
+  background: #f9f7f7;
+  aspect-ratio: 3/4;
+  margin-bottom: 12px;
+}
+
+.pdp-related-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.pdp-related-card:hover .pdp-related-img img { transform: scale(1.05); }
+
+.pdp-related-cat {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  color: #bbb;
+  margin: 0 0 3px;
+}
+
+.pdp-related-name {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+  transition: color 0.2s;
+}
+
+.pdp-related-card:hover .pdp-related-name { color: #888; }
+
+.pdp-related-price {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #888;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .pdp-layout { grid-template-columns: 1fr; gap: 32px; }
+  .pdp-related-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .pdp-related-grid { grid-template-columns: 1fr; }
+  .pdp-actions { flex-wrap: wrap; }
+  .pdp-buy-btn { flex: none; width: 100%; }
+}

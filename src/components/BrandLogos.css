@@ -1,0 +1,100 @@
+.brand-logos {
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+  background: white;
+  padding: 0;
+  overflow: hidden;
+}
+
+.brand-logos-inner {
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  align-items: center;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  border-right: 1px solid #f0f0f0;
+  cursor: default;
+  transition: all 0.3s ease;
+  user-select: none;
+}
+
+.brand-logo:last-child { border-right: none; }
+
+.brand-logo:hover {
+  background: #faf9f7;
+}
+
+.brand-logo span {
+  transition: color 0.3s;
+  white-space: nowrap;
+  color: #aaa;
+}
+
+.brand-logo:hover span {
+  color: #1a1a1a;
+}
+
+/* Style variants */
+.brand-logo--bold-serif span {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border: 2px solid currentColor;
+  padding: 6px 12px;
+}
+
+.brand-logo--script span {
+  font-family: 'Cormorant', 'Georgia', serif;
+  font-size: 24px;
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+.brand-logo--caps span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.brand-logo--monogram .monogram-letter {
+  font-family: 'Cormorant', 'Georgia', serif;
+  font-size: 32px;
+  font-weight: 700;
+  font-style: italic;
+  color: #aaa;
+  transition: color 0.3s;
+}
+
+.brand-logo--monogram:hover .monogram-letter { color: #1a1a1a; }
+
+.brand-logo--icon span {
+  font-size: 28px;
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+
+.brand-logo--icon:hover span { opacity: 0.9; }
+
+@media (max-width: 900px) {
+  .brand-logos-inner {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .brand-logo { border-bottom: 1px solid #f0f0f0; }
+}
+
+@media (max-width: 600px) {
+  .brand-logos-inner {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

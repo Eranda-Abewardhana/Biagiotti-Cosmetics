@@ -1,0 +1,90 @@
+.instagram-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 0;
+  width: 100%;
+}
+
+.grid-cell {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #f8f5f2;
+}
+
+.grid-cell--image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s ease;
+}
+
+.grid-cell--image:hover img {
+  transform: scale(1.06);
+}
+
+.grid-cell-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: all 0.35s ease;
+}
+
+.grid-cell--image:hover .grid-cell-overlay {
+  background: rgba(0,0,0,0.28);
+  opacity: 1;
+}
+
+/* Text cell */
+.grid-cell--text {
+  background: white;
+  border: 1px solid #f0eeeb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid-text-inner {
+  text-align: center;
+  padding: 20px;
+}
+
+.grid-brand {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  margin: 0 0 6px;
+}
+
+.grid-sub {
+  font-family: 'Cormorant', 'Georgia', serif;
+  font-size: 17px;
+  font-weight: 300;
+  font-style: italic;
+  color: #aaa;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 900px) {
+  .instagram-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .instagram-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-cell--text { display: none; }
+}

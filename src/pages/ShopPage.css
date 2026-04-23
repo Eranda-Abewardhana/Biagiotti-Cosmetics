@@ -1,0 +1,227 @@
+.shop-page {}
+
+.shop-container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 60px 24px 100px;
+}
+
+/* Toolbar */
+.shop-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 48px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #eee;
+}
+
+.shop-filters {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: none;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #888;
+  cursor: pointer;
+  padding: 6px 16px;
+  transition: all 0.2s;
+  border-bottom: 2px solid transparent;
+}
+
+.filter-btn:hover { color: #1a1a1a; }
+
+.filter-btn--active {
+  color: #1a1a1a;
+  border-bottom-color: #1a1a1a;
+}
+
+.shop-sort {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.shop-count {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color: #aaa;
+  letter-spacing: 0.5px;
+}
+
+.sort-select {
+  border: 1px solid #ddd;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  color: #1a1a1a;
+  padding: 8px 12px;
+  background: white;
+  cursor: pointer;
+  outline: none;
+  letter-spacing: 0.5px;
+}
+
+/* Product Grid */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px 24px;
+}
+
+/* Product Card */
+.shop-product-card {
+  position: relative;
+}
+
+.product-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #1a1a1a;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  z-index: 2;
+}
+
+.shop-product-image {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: #f9f7f7;
+  aspect-ratio: 3/4;
+}
+
+.shop-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.shop-product-card:hover .shop-product-image img {
+  transform: scale(1.04);
+}
+
+.shop-product-actions {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 14px;
+  background: linear-gradient(to top, rgba(255,255,255,0.96) 60%, transparent);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: all 0.3s ease;
+}
+
+.shop-product-card:hover .shop-product-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.btn-cart {
+  flex: 1;
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-cart:hover { background: #333; }
+
+.btn-wish {
+  background: white;
+  border: 1px solid #ddd;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s;
+  color: #888;
+}
+
+.btn-wish:hover,
+.btn-wish--active {
+  background: #1a1a1a;
+  color: white;
+  border-color: #1a1a1a;
+}
+
+.shop-product-info {
+  padding: 14px 0 0;
+}
+
+.shop-product-category {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  color: #bbb;
+  margin: 0 0 4px;
+  letter-spacing: 0.5px;
+}
+
+.shop-product-name {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0 0 6px;
+}
+
+.shop-product-name a {
+  text-decoration: none;
+  color: #1a1a1a;
+  transition: color 0.2s;
+}
+
+.shop-product-name a:hover { color: #888; }
+
+.stars { display: flex; gap: 2px; margin-bottom: 6px; }
+.star { font-size: 12px; color: #ddd; }
+.star--filled { color: #c9a96e; }
+
+.shop-product-price {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+@media (max-width: 1100px) {
+  .shop-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .shop-grid { grid-template-columns: repeat(2, 1fr); gap: 20px 16px; }
+}
+
+@media (max-width: 480px) {
+  .shop-grid { grid-template-columns: 1fr; }
+  .shop-toolbar { flex-direction: column; align-items: flex-start; }
+}

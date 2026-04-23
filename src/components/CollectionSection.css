@@ -1,0 +1,223 @@
+.collection-section {
+  background: #fff;
+  padding: 80px 0 0;
+}
+
+.collection-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.section-tagline {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #e5e5e5;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-family: 'Cormorant', 'Georgia', serif;
+  font-size: 38px;
+  font-weight: 300;
+  color: #1a1a1a;
+  margin: 0 0 10px;
+  letter-spacing: 1px;
+}
+
+.section-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Layout: image left, products right */
+.collection-layout {
+  display: flex;
+  gap: 0;
+  align-items: stretch;
+}
+
+.collection-image-side {
+  flex: 0 0 50%;
+  overflow: hidden;
+}
+
+.collection-image-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.collection-image-side:hover img {
+  transform: scale(1.03);
+}
+
+.collection-products-side {
+  flex: 0 0 50%;
+  padding: 48px 36px 48px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Products 2-col grid */
+.products-grid-2col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+/* Product Card */
+.product-card {
+  position: relative;
+}
+
+.product-image-wrap {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: #f9f7f7;
+}
+
+.product-image-wrap img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image-wrap img {
+  transform: scale(1.05);
+}
+
+.product-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 12px;
+  background: linear-gradient(to top, rgba(255,255,255,0.95), transparent);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover .product-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.add-to-cart-btn {
+  flex: 1;
+  background: #1a1a1a;
+  color: white;
+  border: none;
+  padding: 9px 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-to-cart-btn:hover {
+  background: #333;
+}
+
+.wishlist-btn {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 8px;
+  cursor: pointer;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s;
+}
+
+.wishlist-btn:hover {
+  background: #1a1a1a;
+  color: white;
+  border-color: #1a1a1a;
+}
+
+.product-info {
+  padding: 12px 0 0;
+}
+
+.product-name {
+  margin: 0 0 4px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.product-name a {
+  text-decoration: none;
+  color: #1a1a1a;
+  transition: color 0.3s;
+}
+
+.product-name a:hover {
+  color: #888;
+}
+
+.product-category {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  color: #aaa;
+  margin: 0 0 4px;
+  letter-spacing: 0.5px;
+}
+
+.product-price {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+  font-weight: 500;
+}
+
+.product-stars {
+  color: #c9a96e;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+  .collection-layout {
+    flex-direction: column;
+  }
+  .collection-image-side {
+    flex: none;
+    height: 400px;
+  }
+  .collection-products-side {
+    padding: 40px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .products-grid-2col {
+    grid-template-columns: 1fr;
+  }
+  .section-title {
+    font-size: 28px;
+  }
+}

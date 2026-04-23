@@ -1,0 +1,222 @@
+.pc-section {
+  padding: 90px 0 100px;
+  background: white;
+}
+
+.pc-container {
+  max-width: 1340px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Track */
+.pc-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.pc-track-outer {
+  flex: 1;
+  overflow: hidden;
+}
+
+.pc-track {
+  display: flex;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pc-slide {
+  padding: 0 12px;
+  box-sizing: border-box;
+}
+
+/* Card */
+.pc-card {
+  position: relative;
+  height: 100%;
+}
+
+/* Badge */
+.pc-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  text-transform: uppercase;
+}
+
+.pc-badge--new {
+  background: #f7ede7;
+  color: #c57c4c;
+  border: 1px solid #f0d8ca;
+}
+
+.pc-badge--sale {
+  background: #f9e9e2;
+  color: #c45d5d;
+  border: 1px solid #f0cccc;
+}
+
+/* Image */
+.pc-image-wrap {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: #faf8f7;
+  aspect-ratio: 3/4;
+}
+
+.pc-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s ease;
+}
+
+.pc-card:hover .pc-image-wrap img {
+  transform: scale(1.04);
+}
+
+/* Hover action icons */
+.pc-actions {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(255,255,255,0);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.pc-card:hover .pc-actions {
+  opacity: 1;
+  background: rgba(255,255,255,0.12);
+}
+
+.pc-action-btn {
+  width: 38px;
+  height: 38px;
+  background: white;
+  border: 1px solid #e8e8e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  color: #1a1a1a;
+  text-decoration: none;
+  transition: all 0.2s;
+  transform: translateY(4px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.pc-card:hover .pc-action-btn {
+  transform: translateY(0);
+}
+
+.pc-action-btn:nth-child(2) { transition-delay: 0.04s; }
+.pc-action-btn:nth-child(3) { transition-delay: 0.08s; }
+
+.pc-action-btn:hover,
+.pc-action-btn--active {
+  background: #1a1a1a;
+  color: white;
+  border-color: #1a1a1a;
+}
+
+.pc-action-btn span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* Info */
+.pc-info {
+  padding: 16px 0 0;
+  text-align: center;
+}
+
+.pc-name {
+  margin: 0 0 4px;
+}
+
+.pc-name a {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12.5px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+  color: #1a1a1a;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.pc-name a:hover { color: #888; }
+
+.pc-category {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  color: #bbb;
+  margin: 0 0 6px;
+}
+
+.pc-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.pc-old-price {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  color: #ccc;
+  text-decoration: line-through;
+}
+
+.pc-price {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #1a1a1a;
+}
+
+/* Stars */
+.pc-stars {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+}
+
+.pc-star { font-size: 11px; color: #ddd; }
+.pc-star--on { color: #d4a855; }
+
+/* Arrows */
+.pc-arrow {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #bbb;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+  flex-shrink: 0;
+}
+
+.pc-arrow:hover:not(:disabled) { color: #1a1a1a; }
+.pc-arrow:disabled { opacity: 0.25; cursor: default; }
+
+@media (max-width: 600px) {
+  .pc-container { padding: 0 16px; }
+  .pc-section { padding: 60px 0 70px; }
+}
